@@ -1,0 +1,209 @@
+html {
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: "Figtree", sans-serif;
+  color: #123a38;
+  background-color: #eef5f3;
+}
+
+h1, h2, h3 {
+  font-family: "Fraunces", serif;
+}
+
+h3 {
+  font-size: 1.35rem;
+}
+
+a { color: #1f6f6a; }
+a:hover { color: #b02e66; }
+
+
+.bar-nav {
+  background-color: #123a38;
+}
+
+.bar-nav .navbar-brand,
+.bar-nav .nav-link {
+  color: #e3f0ee;
+}
+
+.bar-nav .nav-link {
+  border-bottom: 3px solid transparent;
+}
+
+.bar-nav .nav-link:hover,
+.bar-nav .nav-link.active {
+  color: white;
+  border-bottom: 3px solid #f28cb5;
+}
+
+.brand-text {
+  font-family: "Fraunces", serif;
+  font-size: 1.25rem;
+}
+
+
+.antet-carusel {
+  position: relative;
+  background-color: black;
+}
+
+.antet-carusel .carousel-item img {
+  height: 580px;
+  object-fit: cover;
+  filter: brightness(55%);
+}
+
+.antet-carusel-text {
+  position: absolute;
+  bottom: 60px;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  color: white;
+}
+
+.antet-carusel .carousel-control-prev,
+.antet-carusel .carousel-control-next {
+  z-index: 3;
+  width: 8%;
+}
+
+
+.btn.btn-lotus {
+  color: white;
+  background-color: #b02e66;
+  border-color: #b02e66;
+}
+
+.btn.btn-lotus:hover {
+  background-color: #8f2354;
+}
+
+.btn.btn-outline-teal {
+  color: #1f6f6a;
+  border-color: #1f6f6a;
+}
+
+.btn.btn-outline-teal:hover {
+  color: white;
+  background-color: #1f6f6a;
+}
+
+.text-bg-lotus {
+  color: white;
+  background-color: #b02e66;
+}
+
+
+.section {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+.section-white {
+  background-color: white;
+}
+
+.section-dark {
+  background-color: #123a38;
+  color: #e3f0ee;
+}
+
+#despre h3 {
+  margin-top: 28px;
+}
+
+
+.arch img {
+  width: 100%;
+  border-radius: 300px 300px 12px 12px;
+}
+
+
+.clasa-card {
+  background-color: #eef5f3;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.clasa-card img {
+  height: auto;
+}
+
+.clasa-tip,
+.pret,
+.abonamente-nota {
+  font-size: 0.95rem;
+  color: #3d5f5c;
+}
+
+.pret-suma {
+  font-family: "Fraunces", serif;
+  font-size: 1.6rem;
+  color: #b02e66;
+}
+
+
+.orar,
+.abonamente {
+  border-top: 2px solid #123a38;
+}
+
+.orar .row,
+.abonament {
+  padding: 12px 0;
+  border-bottom: 1px solid #c4d8d4;
+}
+
+.abonament-pret {
+  font-weight: bold;
+  color: #b02e66;
+}
+
+
+.accordion-header {
+  font-family: "Figtree", sans-serif;
+  font-size: 1rem;
+}
+
+.accordion-button:not(.collapsed) {
+  color: #123a38;
+  background-color: #eef5f3;
+}
+
+/*footer*/
+.site-footer {
+  background-color: #0e2c2a;
+  color: #c9dcd9;
+  padding-top: 50px;
+  padding-bottom: 24px;
+}
+
+.site-footer h2 {
+  color: white;
+}
+
+.site-footer a {
+  color: white;
+}
+
+.site-footer a:hover {
+  color: #f28cb5;
+}
+
+.social a {
+  display: inline-block;
+  width: 44px;
+  height: 44px;
+  line-height: 42px;
+  text-align: center;
+  border: 1px solid #c9dcd9;
+  border-radius: 50%;
+}
+
+.social a:hover {
+  background-color: #b02e66;
+}
